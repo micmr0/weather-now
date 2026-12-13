@@ -234,6 +234,52 @@
       box-shadow: 0 35px 100px rgba(59,130,246,0.28);
     }
 
+    .astra-feature {
+      border-block: 1px solid rgba(94, 234, 212, 0.12);
+      background: radial-gradient(ellipse at 75% 45%, rgba(45, 212, 191, 0.10), transparent 60%);
+    }
+
+    .astra-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+      gap: clamp(32px, 6vw, 80px);
+      align-items: center;
+    }
+
+    .astra-copy .eyebrow { color: #5eead4; }
+    .astra-copy h2 span { color: #5eead4; }
+    .astra-copy > p { max-width: 600px; font-size: 1.08rem; }
+    .astra-benefits { padding-left: 22px; color: #dbeafe; }
+    .astra-benefits li { margin-block: 12px; }
+    .astra-access {
+      margin-block: 26px;
+      padding: 18px 22px;
+      border-left: 3px solid #5eead4;
+      background: rgba(94, 234, 212, 0.055);
+      border-radius: 0 16px 16px 0;
+    }
+    .astra-access p { margin: 0; }
+    .astra-access strong { color: var(--text); }
+    .astra-access p + p { margin-top: 6px; }
+    .astra-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .astra-film { width: 100%; max-width: 360px; margin: 0; justify-self: center; }
+    .astra-film iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border: 1px solid rgba(94, 234, 212, 0.3);
+      border-radius: 24px;
+      background: #020617;
+      box-shadow: var(--shadow);
+    }
+    .astra-film figcaption { margin-top: 12px; text-align: center; color: var(--muted); font-size: 0.9rem; }
+    .astra-film a { text-underline-offset: 4px; }
+
+    @media (max-width: 700px) {
+      .astra-layout { grid-template-columns: minmax(0, 1fr); }
+      .astra-actions .secondary-btn { width: auto; }
+    }
+
     .features-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -546,6 +592,39 @@
   </header>
 
   <main>
+    <section class="section astra-feature" id="astra" aria-labelledby="astra-heading">
+      <div class="container astra-layout">
+        <div class="astra-copy">
+          <span class="eyebrow">New in Weather Now · Astra</span>
+          <h2 id="astra-heading">Your weather app.<br><span>A whole sky to explore.</span></h2>
+          <p>Meet Astra, the interactive sky map that brings planets and constellations into your Weather Now experience.</p>
+          <ul class="astra-benefits">
+            <li><strong>Look Around:</strong> turn your phone to explore a sky view that follows its orientation, using your location and the selected time.</li>
+            <li><strong>Discover more:</strong> tap planets and constellations for illustrations, star charts and short descriptions.</li>
+            <li><strong>See the bigger picture:</strong> switch to the sky map, explore constellations and preview the sky at a different hour.</li>
+          </ul>
+          <div class="astra-access">
+            <p><strong>Full Astra access with PLUS &amp; PRO.</strong></p>
+            <p>On Free? Try a <strong>10s preview</strong> and discover what is above you.</p>
+          </div>
+          <div class="astra-actions">
+            <a class="secondary-btn" href="https://play.google.com/store/apps/details?id=com.micmr0.weather" target="_blank" rel="noopener noreferrer">Get Weather Now</a>
+            <a class="secondary-btn" href="#plans">Compare plans</a>
+          </div>
+        </div>
+        <figure class="astra-film">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/dDLQO7Cfpyo"
+            title="Astra in Weather Now — Look Around, planets and constellations"
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+          <figcaption>See Astra in action · <a href="https://www.youtube.com/shorts/dDLQO7Cfpyo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="section" id="features">
       <div class="container">
         <div class="section-heading">
@@ -723,6 +802,7 @@
               <tr><td>Ads</td><td>Included</td><td class="yes">No ads</td><td class="yes">No ads</td></tr>
               <tr><td>Weather maps</td><td class="no">✖</td><td class="yes">✔</td><td class="yes">✔</td></tr>
               <tr><td>Saved locations</td><td class="no">✖</td><td class="limit">2</td><td class="limit">5</td></tr>
+              <tr><td>Astra — Sky map</td><td class="limit">10s</td><td class="yes">✔</td><td class="yes">✔</td></tr>
               <tr><td>Home Screen Weather Widget</td><td class="no">✖</td><td class="no">✖</td><td class="yes">✔</td></tr>
             </tbody>
           </table>
